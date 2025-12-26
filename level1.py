@@ -62,10 +62,15 @@
 
 # exercises
 
-def square(number):
-    return number*number
-Square=square(10)
-print(Square)
+# def square(number):
+#     return number*number
+# Square=square(10)
+# print(Square)
 
+def add_monitoring(services):
+    return services + ["monitoring"]
+services = ["rag","frontend","backend","database"]
 
+updated_service = add_monitoring(services)
+print(updated_service)
 
