@@ -97,7 +97,7 @@ question :
 
 """
     response = requests.post(
-        "http://host.docker.internal:11434/api/generate",
+        "http://localhost:11434/api/generate",
         json = {
             "model":"phi3:mini",
             "prompt":prompt,
